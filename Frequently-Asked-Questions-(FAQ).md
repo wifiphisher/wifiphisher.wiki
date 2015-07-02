@@ -1,6 +1,10 @@
-# FAQ
+# FAQ (WIP)
 
-### Is my wireless card compatible with wifiphisher?
+* [Is my wireless card compatible with wifiphisher?](#q1)
+* [What are some effective wireless adapters for using wifiphisher?](#q2)
+* [I have no success using the tool / Nobody is connecting to the rogue AP. What am I doing wrong?](#q3)
+
+### Is my wireless card compatible with wifiphisher? <a name="q1"></a>
 
 In general, there are three things your wireless adapter needs to provide at minimum:
 
@@ -10,13 +14,13 @@ In general, there are three things your wireless adapter needs to provide at min
 
 ***
 
-### What are some effective wireless adapters for using wifiphisher? 
+### What are some effective wireless adapters for using wifiphisher? <a name="q2"></a>
 
 I propose checking this <a href="http://www.aircrack-ng.org/doku.php?id=faq&DokuWiki=5c93d34f1948b90755b958f06a7f4b52#what_is_the_best_wireless_card_to_buy">answer from aircrack-ng's wiki</a>. Same things apply to wifiphisher.
 
 ***
 
-### I have no success using the tool / Nobody is connecting to the rogue AP. What am I doing wrong?
+### I have no success using the tool / Nobody is connecting to the rogue AP. What am I doing wrong? <a name="q3"></a>
 
 The main success factors for the tool are the following:
 
