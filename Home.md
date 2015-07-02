@@ -1,1 +1,1 @@
-Welcome to the Wifiphisher wiki! Wifiphisher is a tool that launches phishing attacks on WiFi networks in order to either obtain passwords or credentials.
+<p align="center"><img src="https://sophron.github.io/wifiphisher/wifiphisher.png" /></p>
