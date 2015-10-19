@@ -16,7 +16,7 @@ In general, there are three things your wireless adapter needs to provide at min
 
 ### What are some effective wireless adapters for using wifiphisher? <a name="q2"></a>
 
-I strongly recommend <a href="http://www.amazon.com/gp/product/B003YI4HRM/?tag=won00-20">Alfa AWUS036H</a> for WiFi hacking.
+I strongly recommend <a href="http://www.amazon.com/gp/product/B003YI4HRM/?tag=won00-20">Alfa AWUS036H</a>.
 
 For a more detailed answer, I propose checking this <a href="http://www.aircrack-ng.org/doku.php?id=faq&DokuWiki=5c93d34f1948b90755b958f06a7f4b52#what_is_the_best_wireless_card_to_buy">answer from aircrack-ng's wiki</a>. Same things apply to wifiphisher.
 
