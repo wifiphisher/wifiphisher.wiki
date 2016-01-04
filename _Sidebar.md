@@ -9,7 +9,7 @@
 * [[List of Wifiphisher Commands]]
 
 **Troubleshooting**
-* [[placeholder]]
+* [[Frequently Asked Questions (FAQ)]]
 
 **Developer Manual**
 * [[Phishing Module]]
