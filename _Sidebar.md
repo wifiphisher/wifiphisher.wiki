@@ -10,6 +10,7 @@
 
 **Troubleshooting**
 * [[Frequently Asked Questions (FAQ)]]
+* [[Bug reporting guidelines]]
 
 **Developer Manual**
 * [[Phishing Module]]
