@@ -7,6 +7,7 @@
 
 **Getting Started**
 * [[List of Wifiphisher Commands]]
+* [[Templates]]
 
 **Troubleshooting**
 * [[Frequently Asked Questions (FAQ)]]
