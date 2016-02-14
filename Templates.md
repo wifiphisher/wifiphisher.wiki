@@ -12,7 +12,8 @@ Type: Not mobile-friendly.
 
 Author:
 ### Office365
-This template can be used to phish both the ```username``` and ```password```  for ```Microsoft Office 365``` platform.
+Replica of Office 365 Login Portal. Template was taken from Phishing Frenzy Templates project.
+Type: Mobile-friendly.
  
 Author:
 ### Linksys
