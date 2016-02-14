@@ -23,5 +23,4 @@ Author: blackhatmonkey
 ### Connection Reset
 Browser message asking for WPA/WPA2 password due to a connection reset. Style changes according the user-agent header.<br>
 Type: Mobile-friendly.
-
 Author:
