@@ -10,6 +10,7 @@ Minimal router configuration page without logos or brands asking for WPA/WPA2 pa
 
 Type: Not mobile-friendly.
 
+Author: Sophron
 Author:
 ### Office365
 Replica of Office 365 Login Portal. Template was taken from Phishing Frenzy Templates project.
