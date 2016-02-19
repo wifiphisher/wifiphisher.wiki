@@ -1,7 +1,6 @@
 * [List of templates](#list-of-templates)
  * [Minimal](#minimal)
  * [Office365](#office365)
- * [Linksys](#linksys)
  * [Connection Reset](connection_reset)
 
 ## List of templates
@@ -18,12 +17,6 @@ Replica of Office 365 Login Portal. Template was taken from Phishing Frenzy Temp
 Type: Mobile-friendly.
  
 Author:
-### Linksys
-Linksys wireless router configuration page asking for WPA/WPA2 password due to a firmware upgrade.
-
-Type: Mobile-friendly.<br>
-
-Author: blackhatmonkey
 ### Connection Reset
 Browser message asking for WPA/WPA2 password due to a connection reset. Style changes according the user-agent header.
 
