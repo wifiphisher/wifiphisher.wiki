@@ -1,2 +1,2 @@
 <p align="center"><img src="https://sophron.github.io/wifiphisher/wifiphisher.png" /></p>
-<p>Welcome to Wifiphisher wiki!</p> <p>This wiki is built by developers, contributors and fans of the tool.</p>
+<p>Welcome to Wifiphisher wiki!</p> <p>This wiki is build by developers, contributors and fans of the tool.</p>
