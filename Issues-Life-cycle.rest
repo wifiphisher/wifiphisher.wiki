@@ -1,1 +1,28 @@
-TEST
+Below all the lables used in issues and their respected roles are explained in detail.
+
+.. image:: http://imgur.com/pa7AV8j.png
+It is used to indicate if the submitted issue is a bug in the software.
+
+.. image:: http://i.imgur.com/qugjSyD.png
+It is used to indicate if the submitted issue has already been reported.
+
+.. image:: http://i.imgur.com/xaRlZZj.png
+It is used to indicate if the submitted issue is a feature request or an enhancement request.
+
+.. image:: http://i.imgur.com/iL8oWyg.png
+It is used to indicate when work on an issue is started.
+
+.. image:: http://i.imgur.com/W8U6GHo.png
+It is used to indicate if the submitted bug is invalid.
+
+.. image:: http://i.imgur.com/xDFObg5.png
+It is used to indicate if the submitted issue is related to phishing scenarios.
+
+.. image:: http://i.imgur.com/GChDTWB.png
+It is used to indicate if the submitted issue is a question.
+
+.. image:: http://i.imgur.com/bRDWRj7.png
+It is used to indicate when a solution to an issue is released in the master repository.
+
+.. image:: http://i.imgur.com/DhU3iCC.png
+It is used to indicate when the submitted bug is completely fixed. 
