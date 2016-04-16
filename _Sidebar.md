@@ -15,3 +15,4 @@
 
 **Developer Manual**
 * [[Phishing Module]]
+* [[Issues Life cycle]]
