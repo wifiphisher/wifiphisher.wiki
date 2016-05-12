@@ -21,8 +21,6 @@ It is used to indicate if the submitted issue is related to phishing scenarios.
 .. image:: http://i.imgur.com/GChDTWB.png
 It is used to indicate if the submitted issue is a question.
 
-.. image:: http://i.imgur.com/bRDWRj7.png
-It is used to indicate when a solution to an issue is released in the master repository.
 
 .. image:: http://i.imgur.com/DhU3iCC.png
 It is used to indicate when the submitted bug is completely fixed. 
