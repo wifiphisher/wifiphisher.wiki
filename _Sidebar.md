@@ -1,6 +1,5 @@
 **Intro**
 * [[What Is Wifiphisher?]]
-* [[Getting Wifiphisher]]
 
 **Installation**
 * [[Requirements]]
